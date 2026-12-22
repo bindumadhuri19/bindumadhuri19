@@ -8,12 +8,12 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Data+Scientist+💻;Data+Analyst+📊;PowerBI+Analyst+⚙️;Dashboard+Designer+📈&center=true&width=500&height=45">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Business+Analyst;Data+%26+BI+Analyst;Marketing+Automation&center=true&width=500&height=45">
 </h3>
 
 ---
 ### 🌐 Portfolio & Links
-- 🔗 **Portfolio**: [bindumadhuri19.github.io](https://bindumadhuri19.github.io/)
+- 🔗 **Portfolio**: [bindu-portfolio-nu.vercel.app](https://bindu-portfolio-nu.vercel.app)
 - 💼 [LinkedIn](https://www.linkedin.com/in/bindu-madhuri-chalasani/)
 - 📊 [Tableau Public](https://public.tableau.com/app/profile/bindu.chalasani/vizzes)
 - 📧 Email: binduchalasani19@gmail.com
@@ -21,9 +21,8 @@
 ### 🧠 About Me
 
 🎓 Master's in Information Technology at **Northern Arizona University**  
-💼 4+ years experience in Business and marketing analytics  
-⚙️ Proficient in Python, SQL, Tableau, Power BI, Snowflake  
-🧪 Skilled in Machine Learning, Data Visualization, Predictive Modeling  
+💼 4 years of experience across business analysis, data/BI, CRM systems, and marketing automation  
+⚙️ SQL, Power BI, Python, Tableau, Snowflake, HubSpot, Salesforce, Dynamics 365, Power Automate, Clay, Zapier  
 🏆 IBM & Google certified  
 
 ### ⚒️ Tech Stack
@@ -41,21 +40,20 @@
 
 ## 📁 Featured Projects
 
-### 🤖 AI Marketing Campaign Builder (Claude + Python + Streamlit)
+### 🧩 Marketing Campaign Operations & Data Integrity System (Python + Streamlit)
 
-- AI-powered campaign generation and quality assurance platform.
-- Multi-agent workflow: Strategist → Content Creator → QA Reviewer.
-- Automated campaign validation including CTA, URL, UTM, placeholder, and compliance checks.
-- Human-in-the-loop approval workflow before campaign deployment.
-- Built using Claude API, Python, Streamlit, and automated QA logic.
+- UTM builder and campaign URL validation, ICP audience and contact quality checks, enrichment validation with exception handling, campaign performance reporting and launch readiness.
+- Fictional sample data, independent portfolio prototype.
 
 🚀 Live Demo:
-https://ai-marketing-campaign-builder-zgqpxr26vzqcasmptacpcg.streamlit.app/
+https://marketing-campaign-data-integrity.streamlit.app/
 
 🔗 GitHub:
-https://github.com/bindumadhuri19/ai-marketing-campaign-builder
+https://github.com/bindumadhuri19/marketing-campaign-operations-data-integrity
 
 ---
+
+## 📊 Data & BI Dashboards
 
 ### 🚗Tesla Stock Sales Analysis (Power BI)
 <p align="center">
@@ -103,6 +101,32 @@ https://github.com/bindumadhuri19/ai-marketing-campaign-builder
 
 ---
 
+### 🎯 GTM Lead Enrichment, Scoring & Routing (Clay + Power Automate)
+
+- AI qualification with exact rules and a gate, enrichment waterfall, Fit/Intent/Reachability scoring (40/40/20), Hot/Nurture/Reject bands, Power Automate Hot alerts and exception handling.
+- 50-account sample: Gate 32/18, Hot 20 / Nurture 12 / Reject 18.
+
+🔗 GitHub:
+https://github.com/bindumadhuri19/clay-power-automate-lead-enrichment-routing
+
+---
+
+### 🤖 AI Marketing Campaign Builder (Claude + Python + Streamlit)
+
+- AI-powered campaign generation and quality assurance platform.
+- Multi-agent workflow: Strategist → Content Creator → QA Reviewer.
+- Automated campaign validation including CTA, URL, UTM, placeholder, and compliance checks.
+- Human-in-the-loop approval workflow before export.
+- Built using Claude API, Python, Streamlit, and automated QA logic.
+
+🚀 Live Demo:
+https://ai-marketing-campaign-builder-zgqpxr26vzqcasmptacpcg.streamlit.app/
+
+🔗 GitHub:
+https://github.com/bindumadhuri19/ai-marketing-campaign-builder
+
+---
+
 ## 🎓 Certifications
 
 - ✅ IBM Data Scientist Professional Certificate  
@@ -124,13 +148,13 @@ https://github.com/bindumadhuri19/ai-marketing-campaign-builder
 
 ### 📬 Let's Connect
 
-I'm always open to **collaboration**, **freelance projects**, and **full-time opportunities** in:
+I'm open to full-time opportunities and collaboration in:
 
-- 📊 **Data Science**  
-- 📈 **Data Analytics**  
-- 🛠️ **Data Engineering**  
-- 📉 **Business Intelligence**  
-- 📋 **Dashboard Development (Power BI/Tableau)**
+- 🚀 **Marketing Automation / Marketing Operations**  
+- 📋 **Business Analysis**  
+- 📊 **Data & BI Analysis**  
+- 🔄 **CRM / RevOps Operations**  
+- 📈 **Dashboard Development (Power BI/Tableau)**
 
 Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/bindu-madhuri-chalasani/)  
 or email me at **binduchalasani19@gmail.com** — let's build something impactful together!
